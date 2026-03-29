@@ -1,0 +1,21 @@
+services:
+  pinchflat:
+    image: ghcr.io/kieraneglin/pinchflat:latest
+    container_name: pinchflat
+    platform: linux/amd64
+    ports:
+      - "8945:8945"
+    volumes:
+      - ./config/pinchflat:/config
+      - ./downloads:/downloads
+    restart: unless-stopped
+
+  jellyfin:
+    image: jellyfin/jellyfin:latest
+    container_name: jellyfin
+    ports:
+      - "8096:8096"
+    volumes:
+      - ./config/jellyfin:/config
+      - ./downloads:/media:ro
+    restart: unless-stopped

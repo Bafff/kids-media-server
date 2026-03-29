@@ -1,0 +1,14 @@
+downloads/
+.DS_Store
+
+# Pinchflat
+config/pinchflat/db/
+config/pinchflat/logs/
+config/pinchflat/metadata/
+config/pinchflat/extras/elixir_tz_data/
+config/pinchflat/extras/cookies.txt
+
+# Jellyfin
+config/jellyfin/data/
+config/jellyfin/log/
+config/jellyfin/metadata/
